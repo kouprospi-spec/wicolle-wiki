@@ -1,5 +1,23 @@
 [
   {
+    "id": "gacha-newseason-kickoff-2026-27",
+    "title": "2026-27シーズン開幕11連ガチャ",
+    "startDate": "2026-11-30",
+    "startTime": "17:00",
+    "endDate": "2026-12-15",
+    "endTime": "14:59",
+    "featuredPlayerIds": [
+      "raphinha-regular-limited-2026-2027",
+      "declan-rice-regular-limited-2026-2027",
+      "dimarco-regular-limited-2026-2027",
+      "schlotterbeck-regular-limited-2026-2027",
+      "nico-paz-regular-limited-2026-2027",
+      "bruno-fernandes-regular-limited-2026-2027",
+      "schick-regular-limited-2026-2027",
+      "modric-regular-limited-2026-2027"
+    ]
+  },
+  {
     "id": "gacha-prometheus-nov-2026",
     "title": "超プロメテウス11連ガチャ",
     "startDate": "2026-11-26",

@@ -57,10 +57,11 @@ const statusData = [
     <a href="/">トップ</a> ＞ <a href="/">選手一覧</a> ＞ {player.name}
   </div>
 
-  <h1>【ウイコレ】{player.name}（{player.cardType}）のステータス・スキル詳細</h1>
+  <h1>{player.name}（{player.cardType}）のステータス・スキル詳細</h1>
 
-  {/* 🆕 🔐 所持フラグ切り替えコントロール */}
-  <div class="owned-toggle-wrapper">
+  {/* 🆕 🔐 見出しバナー内に所持フラグ切り替えコントロールを統合 */}
+  <h2 class="section-title section-title-with-action">
+    <span>{player.name}の基本情報・適正ポジション</span>
     <label class="owned-toggle-label" id="detail-owned-label">
       <input 
         type="checkbox" 
@@ -70,10 +71,8 @@ const statusData = [
       />
       <span class="owned-toggle-text">所持</span>
     </label>
-  </div>
+  </h2>
 
-
-  <h2 class="section-title">{player.name}の基本情報・適正ポジション</h2>
   <div class="profile-flex-container">
     {/* 💡 画像ボックスに拡大用のクリックイベントを設定（スタイルでカーソルを虫眼鏡に） */}
     <div class="player-card-box" id="player-card-trigger" style="cursor: zoom-in;">
@@ -317,43 +316,11 @@ const statusData = [
   .breadcrumb a { color: #0073e6; text-decoration: none; }
   h1 { font-size: 1.6rem; color: #111111; margin: 0 0 15px 0; border-bottom: 1px solid #e1e4e6; padding-bottom: 15px; }
 
-  /* 🆕 🔐 所持フラグ切り替えボタンのスタイル */
-  .owned-toggle-wrapper {
-    display: flex;
-    justify-content: flex-end;
-    margin-bottom: 15px;
-  }
-  .owned-toggle-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 4px 10px;
-    background-color: #f8fafc;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-    cursor: pointer;
-    user-select: none;
-    transition: all 0.2s ease;
-    font-weight: bold;
-    color: #475569;
-    font-size: 0.85rem;
-  }
-  .owned-toggle-label:hover {
-    background-color: #f1f5f9;
-    border-color: #94a3b8;
-  }
-  .owned-toggle-label.is-owned {
-    background-color: #e6fffa;
-    border-color: #00bfa5;
-    color: #00796b;
-  }
-  .owned-toggle-checkbox {
-    width: 15px;
-    height: 15px;
-    cursor: pointer;
-    margin: 0;
-    accent-color: #00bfa5;
-  }
+  .section-title-with-action { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 20px; }
+  .owned-toggle-label { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; background-color: rgba(255, 255, 255, 0.92); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 6px; cursor: pointer; user-select: none; transition: all 0.2s ease; font-weight: bold; color: #334155; font-size: 0.85rem; flex-shrink: 0; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); }
+  .owned-toggle-label:hover { background-color: #ffffff; }
+  .owned-toggle-label.is-owned { background-color: #ffffff; border-color: #ffffff; color: #00796b; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15); }
+  .owned-toggle-checkbox { width: 15px; height: 15px; cursor: pointer; margin: 0; accent-color: #00bfa5; }
 
   .section-title { background-color: #00bfa5; color: #ffffff; font-size: 1.25rem; padding: 10px 15px; margin: 35px 0 15px 0; border-radius: 4px; font-weight: bold; }
   .card-type-highlight { font-weight: bold; color: #e67e22; }
@@ -361,8 +328,7 @@ const statusData = [
   .pos-notice { display: block; font-size: 0.75rem; color: #888; margin-top: 6px; }
   
   .profile-flex-container { display: flex; gap: 20px; align-items: stretch; margin-top: 10px; }
-  
-  /* 📐 先ほど微調整した「縦390px × 横224px」の超美麗サイズ枠 */
+
   .player-card-box { width: 224px; height: 390px; background-color: #f1f5f9; border: 2px solid #e2e8f0; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); transition: transform 0.2s; }
   .player-card-box:hover { transform: scale(1.02); } /* マウスを乗せるとうっすら浮き出る遊び心演出 */
   .player-card-image { width: 100%; height: 100%; object-fit: cover; }
