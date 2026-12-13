@@ -1,5 +1,41 @@
 [
   {
+    "title": "ホリデーキャンペーンログインボーナス",
+    "type": "campaign",
+    "startDate": "2026-12-15",
+    "startTime": "03:00",
+    "endDate": "2026-12-31",
+    "endTime": "02:59",
+    "badgeText": "キャンペーン"
+  },
+  {
+    "title": "ホリデープレゼントマッチ",
+    "type": "event",
+    "startDate": "2026-12-15",
+    "startTime": "15:00",
+    "endDate": "2026-12-31",
+    "endTime": "14:59",
+    "badgeText": "イベント"
+  },
+  {
+    "title": "HGファイブスター11連ガチャ",
+    "type": "gacha",
+    "startDate": "2026-12-11",
+    "startTime": "15:00",
+    "endDate": "2026-12-15",
+    "endTime": "14:59",
+    "badgeText": "ガチャ"
+  },
+  {
+    "title": "SPECIAL チャレンジデイズ",
+    "type": "event",
+    "startDate": "2026-12-09",
+    "startTime": "03:00",
+    "endDate": "2026-12-16",
+    "endTime": "02:59",
+    "badgeText": "イベント"
+  },
+  {
     "title": "新シーズン開幕記念リトライ11連ガチャ",
     "type": "gacha",
     "startDate": "2026-12-07",
@@ -149,15 +185,6 @@
     "startDate": "2026-11-16",
     "startTime": "16:00",
     "endDate": "2026-11-26",
-    "endTime": "14:59",
-    "badgeText": "ガチャ"
-  },
-  {
-    "title": "HGファイブスター11連ガチャ",
-    "type": "gacha",
-    "startDate": "2026-11-12",
-    "startTime": "15:00",
-    "endDate": "2026-11-16",
     "endTime": "14:59",
     "badgeText": "ガチャ"
   },
