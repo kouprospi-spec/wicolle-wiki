@@ -12,7 +12,7 @@ function getPositionCategory(pos: string) {
   if (!pos) return "";
   const p = pos.toUpperCase();
   if (["CF", "ST", "LWG", "RWG", "FW"].includes(p)) return "fw";
-  if (["OMF", "CMF", "LMF", "RMF", "DMF", "RSH", "LSH", "MF"].includes(p)) return "mf";
+  if (["OMF", "CMF", "LMF", "RMF", "DMF", "MF"].includes(p)) return "mf";
   if (["CB", "RSB", "LSB", "DF"].includes(p)) return "df";
   if (["GK"].includes(p)) return "gk";
   return "";

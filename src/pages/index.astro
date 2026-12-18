@@ -8,7 +8,7 @@ function getPositionCategory(pos: string): string {
   if (!pos) return "";
   const p = pos.toUpperCase();
   if (["CF", "ST", "LWG", "RWG", "FW"].includes(p)) return "fw";
-  if (["OMF", "CMF", "LMF", "RMF", "DMF", "RSH", "LSH", "MF"].includes(p)) return "mf";
+  if (["OMF", "CMF", "LMF", "RMF", "DMF", "RMF", "LMF", "MF"].includes(p)) return "mf";
   if (["CB", "RSB", "LSB", "DF"].includes(p)) return "df";
   if (["GK"].includes(p)) return "gk";
   return "";
@@ -69,8 +69,8 @@ function getPositionCategory(pos: string): string {
               <option value="rwg">RWG</option>
               <option value="omf">OMF</option>
               <option value="cmf">CMF</option>
-              <option value="lsh">LSH</option>
-              <option value="rsh">RSH</option>
+              <option value="LMF">LSH</option>
+              <option value="RMF">RSH</option>
               <option value="dmf">DMF</option>
               <option value="cb">CB</option>
               <option value="lsb">LSB</option>
@@ -160,7 +160,7 @@ function getPositionCategory(pos: string): string {
       const currentPos = player.position ? player.position.toUpperCase() : "";
       let pColor = "";
       if (["CF", "ST", "LWG", "RWG", "FW"].includes(currentPos)) pColor = "bg-fw";
-      if (["OMF", "CMF", "DMF", "RSH", "LSH", "MF"].includes(currentPos)) pColor = "bg-mf";
+      if (["OMF", "CMF", "DMF", "RMF", "LMF", "MF"].includes(currentPos)) pColor = "bg-mf";
       if (["CB", "RSB", "LSB", "DF"].includes(currentPos)) pColor = "bg-df";
       if (["GK"].includes(currentPos)) pColor = "bg-gk";
 
